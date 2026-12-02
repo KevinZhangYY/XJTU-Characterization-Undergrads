@@ -10,3 +10,7 @@
 [MSE Database](https://note.kevinzhang.cn)
 
 另外，欢迎访问[个人博客](https://www.kevinzhang.cn)
+
+## XRD 补充阅读 | Further reading
+
+[从寻峰到全谱精修 / From peak finding to Rietveld refinement](notes/powder-xrd-refinement.md)：用四种差谱特征练习选择对照试算。A bilingual exercise on peak positions, widths and relative intensities, with an optional online workbench.
